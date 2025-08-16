@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vihanga Wijesooriya — Senior IFS Technical Consultant</title>
+  <meta name="description" content="Senior IFS Technical Consultant | IFS Cloud & Assyst | Integrations, Customizations, and ERP advisory." />
+  <meta property="og:title" content="Vihanga Wijesooriya — Senior IFS Technical Consultant" />
+  <meta property="og:description" content="IFS Cloud & Assyst practitioner helping teams ship faster with robust integrations and customizations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#0ea5e9" />
+  
+  <style>
+    :root{
+      --bg: #0b1220;         /* background */
+      --card: #0f172a;       /* surfaces */
+      --muted: #94a3b8;      /* secondary text */
+      --text: #e2e8f0;       /* primary text */
+      --accent: #0ea5e9;     /* cyan */
+      --accent-2: #22d3ee;   /* aqua */
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(2,8,23,.35);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; }
+      body{ background-image: radial-gradient(40rem 40rem at 100% -10%, #e0f2fe33 10%, transparent 60%),
+                                radial-gradient(40rem 40rem at -10% 0%, #cffafe33 10%, transparent 60%); }
+    }
+    *{ box-sizing: border-box }
+    html{ scroll-behavior: smooth }
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; line-height:1.6;
+      color:var(--text); background: var(--bg);
+      background-image: radial-gradient(40rem 40rem at 110% -10%, #0ea5e922 10%, transparent 60%),
+                        radial-gradient(40rem 40rem at -10% 0%, #22d3ee22 10%, transparent 60%);
+      min-height:100dvh;
+    }
+    .container{ max-width:1100px; margin:0 auto; padding:0 1rem }
+    .btn{ display:inline-block; padding:.8rem 1.1rem; border-radius:calc(var(--radius) - 6px); text-decoration:none; font-weight:600 }
+    .btn-primary{ background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:white; box-shadow: var(--shadow) }
+    .btn-ghost{ color:var(--text); border:1px solid #334155; background: #0b122000 }
+    header{
+      position:sticky; top:0; z-index:20; backdrop-filter: blur(10px);
+      background: color-mix(in oklab, var(--bg), transparent 70%);
+      border-bottom: 1px solid #1f2937aa;
+    }
+    nav{ display:flex; align-items:center; justify-content:space-between; padding:.7rem 0 }
+    .brand{ display:flex; align-items:center; gap:.75rem; text-decoration:none; color:var(--text) }
+    .logo{ width:40px; height:40px; border-radius:50%; display:grid; place-items:center; font-weight:800; background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#001122 }
+    .nav-links{ display:flex; gap:1rem; align-items:center }
+    .nav-links a{ color:var(--muted); text-decoration:none; font-weight:600 }
+    .nav-links a:hover{ color:var(--text) }
+    .mobile-toggle{ display:none }
+
+    .hero{ padding:5rem 0 3rem }
+    .grid{ display:grid; gap:1.25rem }
+    .grid-2{ grid-template-columns: 1.1fr .9fr }
+    .card{ background: var(--card); border:1px solid #1f2937aa; border-radius: var(--radius); padding:1.25rem; box-shadow: var(--shadow) }
+    h1{ font-size: clamp(2rem, 4vw + .5rem, 3rem); line-height:1.1; margin:0 0 .75rem; letter-spacing:-.02em }
+    h2{ font-size: clamp(1.5rem, 2vw + .5rem, 2rem); margin:0 0 .5rem }
+    h3{ font-size:1.1rem; margin:.25rem 0 }
+    p.lead{ font-size: clamp(1rem, 1.2vw + .3rem, 1.2rem); color:var(--muted); margin:.5rem 0 1.25rem }
+    .badges{ display:flex; flex-wrap:wrap; gap:.5rem }
+    .badge{ padding:.4rem .6rem; border-radius:999px; font-size:.9rem; border:1px solid #334155; color:var(--muted) }
+    .kpis{ display:grid; grid-template-columns: repeat(3, 1fr); gap:.75rem; margin-top:.75rem }
+    .kpi{ background:#0b122044; padding:.8rem; border-radius: calc(var(--radius) - 8px); text-align:center; border:1px dashed #334155 }
+
+    section{ padding:2rem 0 }
+    .cards{ display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:1rem }
+    .card:hover{ translate:0 -2px }
+    .list{ display:grid; gap:.6rem; color:var(--muted) }
+    .list li{ list-style:none; padding-left:1.1rem; position:relative }
+    .list li::before{ content:"•"; position:absolute; left:0; color:var(--accent) }
+
+    footer{ border-top:1px solid #1f2937aa; padding:2rem 0; color:var(--muted) }
+
+    /* Mobile */
+    @media (max-width: 800px){
+      .grid-2{ grid-template-columns: 1fr }
+      .nav-links{ display:none }
+      .mobile-toggle{ display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:12px; border:1px solid #334155; background:#0b122000; color:var(--text) }
+      .nav-open .nav-links{ position:absolute; inset:60px 1rem auto; background: var(--card); border:1px solid #1f2937aa; display:flex; flex-direction:column; padding:1rem; border-radius: var(--radius) }
+    }
+
+    /* Utilities */
+    .muted{ color:var(--muted) }
+    .spacer{ height:1px; background:#1f2937aa; margin:1.25rem 0 }
+    .center{ text-align:center }
+  </style>
+</head>
+<body>
+  <a href="#main" class="sr-only">Skip to content</a>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to home">
+          <span class="logo" aria-hidden="true">VW</span>
+          <strong>Vihanga Wijesooriya</strong>
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+        <div class="nav-links" role="menubar">
+          <a role="menuitem" href="#about">About</a>
+          <a role="menuitem" href="#skills">Skills</a>
+          <a role="menuitem" href="#certs">Certifications</a>
+          <a role="menuitem" href="#services">Services</a>
+          <a role="menuitem" href="#work">Work</a>
+          <a role="menuitem" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h1>Senior IFS Technical Consultant</h1>
+          <p class="lead">I help teams deliver reliable <strong>IFS Cloud</strong> and <strong>IFS Assyst</strong> solutions — from integrations & customizations to performance tuning and technical coaching.</p>
+          <div class="badges" aria-label="Highlights">
+            <span class="badge">IFS Cloud • Assyst</span>
+            <span class="badge">Integrations (REST/SOAP)</span>
+            <span class="badge">SQL • PL/SQL • Java</span>
+            <span class="badge">PowerShell • Python</span>
+          </div>
+          <div style="margin-top:1.25rem; display:flex; gap:.6rem; flex-wrap:wrap">
+            <!-- TODO: replace mailto with your real email -->
+            <a class="btn btn-primary" href="mailto:your.email@example.com">Contact me</a>
+            <!-- TODO: replace with your LinkedIn URL -->
+            <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">LinkedIn</a>
+            <!-- TODO: replace with your CV file URL later -->
+            <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Download CV</a>
+          </div>
+          <div class="kpis" aria-label="At a glance">
+            <div class="kpi"><h3>12+</h3><p class="muted">IFS Certifications</p></div>
+            <div class="kpi"><h3>8+ yrs</h3><p class="muted">Consulting Experience</p></div>
+            <div class="kpi"><h3>100k+</h3><p class="muted">Post Impressions</p></div>
+          </div>
+        </div>
+        <div class="card" aria-label="Quick summary">
+          <h2>What I do</h2>
+          <ul class="list">
+            <li>Design & build <strong>IFS integrations</strong> (IFS Connect, REST/SOAP, queues).</li>
+            <li>Develop <strong>customizations & reports</strong> that are maintainable and secure.</li>
+            <li>Advise on <strong>Assyst</strong> configuration, workflows, and best practices.</li>
+            <li>Automate CI/CD and <strong>DevOps</strong> pipelines for faster releases.</li>
+          </ul>
+          <div class="spacer"></div>
+          <p class="muted">Available for freelance/consulting. Based in UAE/Sri Lanka; working globally.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / SKILLS / CERTS -->
+    <section id="about">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>About</h2>
+          <p>I'm Vihanga, a results‑oriented technical consultant focusing on <strong>IFS Cloud</strong> and <strong>IFS Assyst</strong>. I enjoy solving messy integration problems, making performance improvements measurable, and sharing practical tips with the community.</p>
+          <p>Previously a physics tutor, I bring a teacher’s mindset to documentation and knowledge transfer.</p>
+        </div>
+        <div class="card" id="skills">
+          <h2>Skills</h2>
+          <div class="badges" aria-label="Skill badges">
+            <span class="badge">IFS Cloud</span>
+            <span class="badge">IFS Assyst</span>
+            <span class="badge">IFS Connect</span>
+            <span class="badge">REST / SOAP APIs</span>
+            <span class="badge">SQL • PL/SQL</span>
+            <span class="badge">PowerShell • Bash</span>
+            <span class="badge">Python • JavaScript</span>
+            <span class="badge">Docker • Azure</span>
+            <span class="badge">Power BI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs">
+      <div class="container">
+        <div class="card">
+          <h2>Certifications</h2>
+          <div class="cards">
+            <div class="card"><h3>IFS Certified Practitioner — Assyst Consultant</h3><p class="muted">2024</p></div>
+            <div class="card"><h3>IFS Certified Practitioner — Technical Consultant</h3><p class="muted">2024</p></div>
+            <div class="card"><h3>IFS Certified Practitioner — Web Development</h3><p class="muted">2024</p></div>
+            <div class="card"><h3>IFS Certified Consultant — Integrations Developer (IFS Cloud)</h3><p class="muted">2024</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <div class="card">
+          <h2>Services</h2>
+          <div class="cards">
+            <div class="card">
+              <h3>IFS Integrations</h3>
+              <p class="muted">Designing robust integrations with IFS Connect, REST/SOAP, message queues, and error handling.</p>
+            </div>
+            <div class="card">
+              <h3>Customizations & Reporting</h3>
+              <p class="muted">Clean and maintainable custom logic, projections, and BI-friendly outputs.</p>
+            </div>
+            <div class="card">
+              <h3>Assyst Configuration</h3>
+              <p class="muted">Workflows, forms, and automation aligned to your support processes.</p>
+            </div>
+            <div class="card">
+              <h3>Advisory & Training</h3>
+              <p class="muted">Code reviews, performance tuning, and hands-on upskilling for teams.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / CASE STUDIES -->
+    <section id="work">
+      <div class="container">
+        <div class="card">
+          <h2>Selected Work</h2>
+          <div class="cards">
+            <div class="card">
+              <h3>Manufacturing: MES ↔ IFS Cloud</h3>
+              <p class="muted">Designed resilient API integration with retries & monitoring. Reduced sync failures by ~90%.</p>
+            </div>
+            <div class="card">
+              <h3>Service Management: Assyst Workflow</h3>
+              <p class="muted">Built request workflows and SLAs; improved first-response time and reporting visibility.</p>
+            </div>
+            <div class="card">
+              <h3>Reporting Modernization</h3>
+              <p class="muted">Streamlined legacy reports into parameterized outputs ready for Power BI.</p>
+            </div>
+          </div>
+          <p class="muted" style="margin-top:1rem">More examples and references available on request.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>Get in touch</h2>
+          <p>Interested in working together or have a question? Reach out via email or LinkedIn.</p>
+          <ul class="list">
+            <li>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+            <li>LinkedIn: <a href="#" target="_blank" rel="noopener">Add your profile URL</a></li>
+            <li>YouTube: <a href="#" target="_blank" rel="noopener">Add channel URL (optional)</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Speaking & Training</h2>
+          <p class="muted">I enjoy sharing practical IFS tips and integration patterns. Happy to run internal tech talks or short workshops tailored to your stack.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="center">
+    <div class="container">
+      <p>© <span id="y"></span> Vihanga Wijesooriya • Made with a lightweight, accessible, single‑file site. 🚀</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vihanga Wijesooriya",
+    "jobTitle": "Senior IFS Technical Consultant",
+    "knowsAbout": ["IFS Cloud", "IFS Assyst", "Integrations", "APIs", "SQL", "DevOps"],
+    "email": "mailto:your.email@example.com",
+    "url": "",
+    "sameAs": [
+      "https://www.linkedin.com/in/your-linkedin",
+      "https://youtube.com/your-channel"
+    ]
+  }
+  </script>
+</body>
+</html>
